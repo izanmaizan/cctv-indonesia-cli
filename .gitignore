@@ -1,0 +1,16 @@
+# Media hasil rekaman & snapshot (user-generated)
+captures/
+snapshots/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db

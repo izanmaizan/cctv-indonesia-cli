@@ -1,0 +1,264 @@
+#!/usr/bin/env bash
+#===============================================================================
+#  CCTV INDONESIA CLI v3.0
+#  Terminal-based CCTV viewer for Indonesian public streams
+#===============================================================================
+set -euo pipefail
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+STREAMS_FILE="${SCRIPT_DIR}/streams.json"
+CAPTURES_DIR="${SCRIPT_DIR}/captures"
+SNAPSHOTS_DIR="${SCRIPT_DIR}/snapshots"
+TUI="${SCRIPT_DIR}/tui.py"
+JSON_HELPER="${SCRIPT_DIR}/json_helper.py"
+
+# Colors
+RED='\033[0;31m'; GREEN='\033[0;32m'; YELLOW='\033[1;33m'
+BLUE='\033[0;34m'; CYAN='\033[0;36m'; BOLD='\033[1m'; DIM='\033[2m'; NC='\033[0m'
+
+print_banner() {
+    echo -e "${CYAN}"
+    cat << 'EOF'
+   ██████╗ ██████╗████████╗██╗   ██╗    ██╗███╗   ██╗██████╗  ██████╗ 
+  ██╔════╝██╔════╝╚══██╔══╝██║   ██║    ██║████╗  ██║██╔══██╗██╔═══██╗
+  ██║     ██║        ██║   ██║   ██║    ██║██╔██╗ ██║██║  ██║██║   ██║
+  ██║     ██║        ██║   ╚██╗ ██╔╝    ██║██║╚██╗██║██║  ██║██║   ██║
+  ╚██████╗╚██████╗   ██║    ╚████╔╝     ██║██║ ╚████║██████╔╝╚██████╔╝
+   ╚═════╝ ╚═════╝   ╚═╝     ╚═══╝      ╚═╝╚═╝  ╚═══╝╚═════╝  ╚═════╝ 
+                   INDONESIA - Verified Working Streams
+EOF
+    echo -e "${NC}"
+}
+
+print_help() {
+    print_banner
+    echo -e "${BOLD}PENGGUNAAN:${NC} ./cctv <command> [options]"
+    echo ""
+    echo -e "${BOLD}PERINTAH UTAMA:${NC}"
+    echo -e "  ${GREEN}tui${NC}              Mode interaktif (hierarkis: Provinsi > Kab/Kota > CCTV)"
+    echo -e "  ${GREEN}list${NC}             Tampilkan daftar stream"
+    echo -e "  ${GREEN}play${NC} <id>        Putar stream"
+    echo -e "  ${GREEN}record${NC} <id>      Rekam stream"
+    echo -e "  ${GREEN}snapshot${NC} <id>    Ambil screenshot"
+    echo -e "  ${GREEN}info${NC} <id>        Info detail stream"
+    echo -e "  ${GREEN}test${NC} <id>        Test koneksi stream"
+    echo -e "  ${GREEN}stats${NC}            Tampilkan statistik"
+    echo ""
+    echo -e "${BOLD}OPSI:${NC}"
+    echo "  --filter, -f     Filter berdasarkan nama/lokasi"
+    echo "  --by-region      Kelompokkan per region"
+    echo "  --low-latency    Putar dengan latency rendah"
+    echo "  --duration, -d   Durasi rekaman (detik)"
+    echo ""
+    echo -e "${BOLD}CONTOH:${NC}"
+    echo "  ./cctv tui                        # Mode interaktif"
+    echo "  ./cctv list                       # Semua stream"
+    echo "  ./cctv list --filter Padang       # Filter Padang"
+    echo "  ./cctv list --by-region           # Per region"
+    echo "  ./cctv play 1                     # Putar stream #1"
+    echo "  ./cctv play 'Pantai Carocok'      # Putar by nama"
+    echo "  ./cctv play 1 --low-latency       # Low latency"
+    echo "  ./cctv record 1 -d 60             # Rekam 60 detik"
+    echo ""
+    echo -e "${BOLD}DOKUMENTASI:${NC}"
+    echo "  ./cctv help               # Bantuan singkat"
+    echo "  cat docs/PANDUAN.md       # Panduan lengkap"
+}
+
+log_info() { echo -e "${BLUE}[INFO]${NC} $1"; }
+log_ok() { echo -e "${GREEN}[OK]${NC} $1"; }
+log_warn() { echo -e "${YELLOW}[WARN]${NC} $1"; }
+log_error() { echo -e "${RED}[ERROR]${NC} $1" >&2; }
+
+ensure_dirs() { mkdir -p "$CAPTURES_DIR" "$SNAPSHOTS_DIR"; }
+
+get_stream_url() {
+    python3 "$JSON_HELPER" -f "$STREAMS_FILE" get-url "$1" 2>/dev/null
+}
+
+get_stream_info() {
+    python3 "$JSON_HELPER" -f "$STREAMS_FILE" get-stream "$1" 2>/dev/null
+}
+
+cmd_tui() {
+    [[ ! -f "$STREAMS_FILE" ]] && log_warn "Database kosong"
+    exec python3 "$TUI"
+}
+
+cmd_list() {
+    local filter="" by_region="" json=""
+    while [[ $# -gt 0 ]]; do
+        case $1 in
+            --filter|-f) filter="$2"; shift 2 ;;
+            --by-region) by_region="--by-region"; shift ;;
+            --json) json="--json"; shift ;;
+            *) shift ;;
+        esac
+    done
+    
+    [[ ! -f "$STREAMS_FILE" ]] && { log_error "Database tidak ditemukan."; exit 1; }
+    
+    echo -e "\n${BOLD}Daftar CCTV Indonesia:${NC}"
+    echo -e "${DIM}────────────────────────────────────────────────────────────${NC}"
+    
+    local args=(list)
+    [[ -n "$filter" ]] && args+=(--filter "$filter")
+    [[ -n "$by_region" ]] && args+=($by_region)
+    [[ -n "$json" ]] && args+=($json)
+    
+    python3 "$JSON_HELPER" -f "$STREAMS_FILE" "${args[@]}"
+    
+    echo -e "${DIM}────────────────────────────────────────────────────────────${NC}"
+    local total=$(python3 "$JSON_HELPER" -f "$STREAMS_FILE" count ${filter:+--filter "$filter"} 2>/dev/null || echo 0)
+    echo -e "${DIM}Total: $total streams${NC}\n"
+}
+
+cmd_play() {
+    local identifier="" low_latency=""
+    while [[ $# -gt 0 ]]; do
+        case $1 in
+            --low-latency) low_latency="yes"; shift ;;
+            -*) shift ;;
+            *) identifier="$1"; shift ;;
+        esac
+    done
+    
+    [[ -z "$identifier" ]] && { log_error "Usage: ./cctv play <nama|nomor>"; exit 1; }
+    
+    local url=$(get_stream_url "$identifier")
+    [[ -z "$url" ]] && { log_error "Stream tidak ditemukan: $identifier"; exit 1; }
+    
+    local info=$(get_stream_info "$identifier")
+    local name=$(echo "$info" | python3 -c "import json,sys; print(json.load(sys.stdin).get('name','Unknown'))" 2>/dev/null || echo "Unknown")
+    
+    log_info "Memutar: $name"
+    log_info "URL: $url"
+    
+    local cmd=(mpv --force-window=yes)
+    [[ -n "$low_latency" ]] && cmd+=(--no-cache --untimed --profile=low-latency)
+    
+    if [[ "$url" == *"youtube"* ]]; then
+        : # mpv handles YouTube
+    else
+        cmd+=(--demuxer-lavf-format=hls)
+    fi
+    
+    cmd+=("--title=CCTV: $name" "$url")
+    
+    "${cmd[@]}" || log_error "Gagal memutar stream"
+}
+
+cmd_record() {
+    local identifier="" duration=60 output=""
+    while [[ $# -gt 0 ]]; do
+        case $1 in
+            --duration|-d) duration="$2"; shift 2 ;;
+            --output|-o) output="$2"; shift 2 ;;
+            -*) shift ;;
+            *) identifier="$1"; shift ;;
+        esac
+    done
+    
+    [[ -z "$identifier" ]] && { log_error "Usage: ./cctv record <nama|nomor> [-d durasi]"; exit 1; }
+    
+    local url=$(get_stream_url "$identifier")
+    [[ -z "$url" ]] && { log_error "Stream tidak ditemukan"; exit 1; }
+    
+    ensure_dirs
+    local info=$(get_stream_info "$identifier")
+    local name=$(echo "$info" | python3 -c "import json,sys; print(json.load(sys.stdin).get('name','stream').replace(' ','_'))" 2>/dev/null || echo "stream")
+    
+    [[ -z "$output" ]] && output="${CAPTURES_DIR}/${name}_$(date +%Y%m%d_%H%M%S).mp4"
+    
+    log_info "Merekam: $name"
+    log_info "Durasi: ${duration}s"
+    log_info "Output: $output"
+    
+    ffmpeg -y -i "$url" -c copy -t "$duration" "$output" 2>/dev/null && log_ok "Tersimpan: $output"
+}
+
+cmd_snapshot() {
+    local identifier="" output=""
+    while [[ $# -gt 0 ]]; do
+        case $1 in
+            --output|-o) output="$2"; shift 2 ;;
+            -*) shift ;;
+            *) identifier="$1"; shift ;;
+        esac
+    done
+    
+    [[ -z "$identifier" ]] && { log_error "Usage: ./cctv snapshot <nama|nomor>"; exit 1; }
+    
+    local url=$(get_stream_url "$identifier")
+    [[ -z "$url" ]] && { log_error "Stream tidak ditemukan"; exit 1; }
+    
+    ensure_dirs
+    local info=$(get_stream_info "$identifier")
+    local name=$(echo "$info" | python3 -c "import json,sys; print(json.load(sys.stdin).get('name','stream').replace(' ','_'))" 2>/dev/null || echo "stream")
+    
+    [[ -z "$output" ]] && output="${SNAPSHOTS_DIR}/${name}_$(date +%Y%m%d_%H%M%S).jpg"
+    
+    log_info "Mengambil screenshot: $name"
+    ffmpeg -y -i "$url" -vframes 1 -q:v 2 "$output" 2>/dev/null && log_ok "Tersimpan: $output"
+}
+
+cmd_info() {
+    local identifier="$1"
+    [[ -z "$identifier" ]] && { log_error "Usage: ./cctv info <nama|nomor>"; exit 1; }
+    python3 "$JSON_HELPER" -f "$STREAMS_FILE" info "$identifier"
+}
+
+cmd_test() {
+    local identifier="$1"
+    [[ -z "$identifier" ]] && { log_error "Usage: ./cctv test <nama|nomor>"; exit 1; }
+    
+    local url=$(get_stream_url "$identifier")
+    [[ -z "$url" ]] && { log_error "Stream tidak ditemukan"; exit 1; }
+    
+    local info=$(get_stream_info "$identifier")
+    local name=$(echo "$info" | python3 -c "import json,sys; print(json.load(sys.stdin).get('name','Unknown'))" 2>/dev/null || echo "Unknown")
+    
+    log_info "Testing: $name"
+    log_info "URL: $url"
+    
+    if command -v ffprobe &>/dev/null; then
+        if timeout 10 ffprobe -v quiet -show_format "$url" &>/dev/null; then
+            log_ok "Stream accessible ✓"
+        else
+            log_error "Stream tidak dapat diakses ✗"
+        fi
+    else
+        if curl -s -o /dev/null -w "%{http_code}" --connect-timeout 10 "$url" | grep -qE "200|302"; then
+            log_ok "URL reachable"
+        else
+            log_error "URL tidak dapat diakses"
+        fi
+    fi
+}
+
+cmd_stats() {
+    [[ ! -f "$STREAMS_FILE" ]] && { log_error "Database tidak ditemukan."; exit 1; }
+    python3 "$JSON_HELPER" -f "$STREAMS_FILE" stats
+}
+
+main() {
+    ensure_dirs
+    [[ $# -eq 0 ]] && { print_help; exit 0; }
+    
+    local cmd="$1"; shift
+    case "$cmd" in
+        tui|ui) cmd_tui "$@" ;;
+        list|ls) cmd_list "$@" ;;
+        play|view|watch) cmd_play "$@" ;;
+        record|rec) cmd_record "$@" ;;
+        snapshot|snap|ss) cmd_snapshot "$@" ;;
+        info|show) cmd_info "$@" ;;
+        test|check) cmd_test "$@" ;;
+        stats) cmd_stats "$@" ;;
+        -h|--help|help) print_help ;;
+        -v|--version) echo "cctv-indonesia-cli v3.0 - Verified Streams" ;;
+        *) log_error "Perintah tidak dikenal: $cmd"; exit 1 ;;
+    esac
+}
+
+main "$@"
