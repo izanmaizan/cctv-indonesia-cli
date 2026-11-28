@@ -11,48 +11,384 @@
       "province": "Sumatera Barat",
       "source": "streamcctv.padang.go.id",
       "streams": [
-        {"id": "pdg-alai-01", "name": "UPTD Pasar Alai 1", "url": "https://streamcctv.padang.go.id:3000/stream/8s3Tozcz-txQo-Tnb8-AF6r-49WaCG3aP2is/channel/0/hlsll/live/index.m3u8", "location": "UPTD Pasar Alai", "province": "Sumatera Barat", "type": "HLS", "status": "verified"},
-        {"id": "pdg-alai-02", "name": "UPTD Pasar Alai 2", "url": "https://streamcctv.padang.go.id:3000/stream/HaA7Kyfr-kD8H-8Das-L8Xi-KAbCnhJOIj4r/channel/0/hlsll/live/index.m3u8", "location": "UPTD Pasar Alai", "province": "Sumatera Barat", "type": "HLS", "status": "verified"},
-        {"id": "pdg-alai-03", "name": "UPTD Pasar Alai 3", "url": "https://streamcctv.padang.go.id:3000/stream/gbDCn1H5-5O1X-nGiw-oFbk-hoi8iccOfAyf/channel/0/hlsll/live/index.m3u8", "location": "UPTD Pasar Alai", "province": "Sumatera Barat", "type": "HLS", "status": "verified"},
-        {"id": "pdg-alai-04", "name": "UPTD Pasar Alai 4", "url": "https://streamcctv.padang.go.id:3000/stream/tswPljNS-izXr-70K4-T0AB-wBcTsNuePkQy/channel/0/hlsll/live/index.m3u8", "location": "UPTD Pasar Alai", "province": "Sumatera Barat", "type": "HLS", "status": "verified"},
-        {"id": "pdg-kototangah-01", "name": "Kec. Koto Tangah 1", "url": "https://streamcctv.padang.go.id:3000/stream/6PWMjJyt-eUNx-wJGc-lP5b-0j5VsLzgY8s3/channel/0/hlsll/live/index.m3u8", "location": "Kecamatan Koto Tangah", "province": "Sumatera Barat", "type": "HLS", "status": "verified"},
-        {"id": "pdg-kototangah-02", "name": "Kec. Koto Tangah 2", "url": "https://streamcctv.padang.go.id:3000/stream/BblFUpGh-3gdz-zIy3-zZYm-aLTo50PkjI7S/channel/0/hlsll/live/index.m3u8", "location": "Kecamatan Koto Tangah", "province": "Sumatera Barat", "type": "HLS", "status": "verified"},
-        {"id": "pdg-kototangah-03", "name": "Kec. Koto Tangah 3", "url": "https://streamcctv.padang.go.id:3000/stream/ZJnbOXDC-JMGk-Xwyg-xOTr-9rcRImuRytWa/channel/0/hlsll/live/index.m3u8", "location": "Kecamatan Koto Tangah", "province": "Sumatera Barat", "type": "HLS", "status": "verified"},
-        {"id": "pdg-balaikota-01", "name": "Balaikota - Belakang Pos Masuk", "url": "https://streamcctv.padang.go.id:3000/stream/wKejugE6-n9TW-Qxl1-tsE0-tbZ6BE0kBS2T/channel/0/hlsll/live/index.m3u8", "location": "Balaikota Padang", "province": "Sumatera Barat", "type": "HLS", "status": "verified"},
-        {"id": "pdg-balaikota-02", "name": "Balaikota - Bundaran", "url": "https://streamcctv.padang.go.id:3000/stream/rFcDZXdD-eg40-9TI8-ch2t-T7XDYGwi5bje/channel/0/hlsll/live/index.m3u8", "location": "Balaikota Padang", "province": "Sumatera Barat", "type": "HLS", "status": "verified"},
-        {"id": "pdg-balaikota-03", "name": "Balaikota - Gardu PLN", "url": "https://streamcctv.padang.go.id:3000/stream/o31q5yaQ-X9mG-LLb2-ZeKu-XnUTwcdI77iD/channel/0/hlsll/live/index.m3u8", "location": "Balaikota Padang", "province": "Sumatera Barat", "type": "HLS", "status": "verified"},
-        {"id": "pdg-balaikota-04", "name": "Balaikota - Gerbang Masuk", "url": "https://streamcctv.padang.go.id:3000/stream/eapqWwwq-Zrt5-RZjS-ou4E-aEZRybsjb1MN/channel/0/hlsll/live/index.m3u8", "location": "Balaikota Padang", "province": "Sumatera Barat", "type": "HLS", "status": "verified"},
-        {"id": "pdg-balaikota-05", "name": "Balaikota - Lapangan Apeksi", "url": "https://streamcctv.padang.go.id:3000/stream/rnl0x2Ip-TMJz-nAud-ZdCX-ILoj6TqkISWP/channel/0/hlsll/live/index.m3u8", "location": "Balaikota Padang", "province": "Sumatera Barat", "type": "HLS", "status": "verified"},
-        {"id": "pdg-balaikota-06", "name": "Balaikota - Lapangan Apel", "url": "https://streamcctv.padang.go.id:3000/stream/YPINFGp4-kY32-VwVF-VcFl-ZCiK0Gqe1Iud/channel/0/hlsll/live/index.m3u8", "location": "Balaikota Padang", "province": "Sumatera Barat", "type": "HLS", "status": "verified"},
-        {"id": "pdg-balaikota-07", "name": "Balaikota - Pintu Keluar", "url": "https://streamcctv.padang.go.id:3000/stream/oenBR9SL-2hAp-HFPP-30KG-sjLChXQ9pyDj/channel/0/hlsll/live/index.m3u8", "location": "Balaikota Padang", "province": "Sumatera Barat", "type": "HLS", "status": "verified"},
-        {"id": "pdg-nanggalo-01", "name": "UPTD Pasar Nanggalo 1", "url": "https://streamcctv.padang.go.id:3000/stream/YaGqI6yZ-shWQ-dcj4-Knxf-gpqNhH5664XL/channel/0/hlsll/live/index.m3u8", "location": "UPTD Pasar Nanggalo", "province": "Sumatera Barat", "type": "HLS", "status": "verified"},
-        {"id": "pdg-nanggalo-02", "name": "UPTD Pasar Nanggalo 2", "url": "https://streamcctv.padang.go.id:3000/stream/DKYYSz9I-TifQ-AMEx-ODQ0-SMnaxa25oFHu/channel/0/hlsll/live/index.m3u8", "location": "UPTD Pasar Nanggalo", "province": "Sumatera Barat", "type": "HLS", "status": "verified"},
-        {"id": "pdg-nanggalo-03", "name": "UPTD Pasar Nanggalo 3", "url": "https://streamcctv.padang.go.id:3000/stream/OjEAGH6L-kVMK-j6q8-UEde-Cmub6yVqBEio/channel/0/hlsll/live/index.m3u8", "location": "UPTD Pasar Nanggalo", "province": "Sumatera Barat", "type": "HLS", "status": "verified"},
-        {"id": "pdg-nanggalo-04", "name": "UPTD Pasar Nanggalo 4", "url": "https://streamcctv.padang.go.id:3000/stream/ITYquU2X-L23y-4CWs-JhhL-A69xcNtwkG1T/channel/0/hlsll/live/index.m3u8", "location": "UPTD Pasar Nanggalo", "province": "Sumatera Barat", "type": "HLS", "status": "verified"},
-        {"id": "pdg-belimbing-01", "name": "UPTD Pasar Belimbing 1", "url": "https://streamcctv.padang.go.id:3000/stream/Ilnm4lTw-fp5C-EtQn-SOqq-4RYFC3t6XosT/channel/0/hlsll/live/index.m3u8", "location": "UPTD Pasar Belimbing", "province": "Sumatera Barat", "type": "HLS", "status": "verified"},
-        {"id": "pdg-belimbing-02", "name": "UPTD Pasar Belimbing 2", "url": "https://streamcctv.padang.go.id:3000/stream/S1SEA7I7-HIw2-WwG5-9qKn-fLAfNk9ni7qI/channel/0/hlsll/live/index.m3u8", "location": "UPTD Pasar Belimbing", "province": "Sumatera Barat", "type": "HLS", "status": "verified"},
-        {"id": "pdg-belimbing-03", "name": "UPTD Pasar Belimbing 3", "url": "https://streamcctv.padang.go.id:3000/stream/bk53IoWu-Ehxi-N4ZP-RzQ7-xbivBJ1fbCLb/channel/0/hlsll/live/index.m3u8", "location": "UPTD Pasar Belimbing", "province": "Sumatera Barat", "type": "HLS", "status": "verified"},
-        {"id": "pdg-belimbing-04", "name": "UPTD Pasar Belimbing 4", "url": "https://streamcctv.padang.go.id:3000/stream/RSZskmUe-eKNz-g1B6-K8Kr-Wi6n7o75LxSH/channel/0/hlsll/live/index.m3u8", "location": "UPTD Pasar Belimbing", "province": "Sumatera Barat", "type": "HLS", "status": "verified"},
-        {"id": "pdg-kuranji-01", "name": "Kec. Kuranji 1", "url": "https://streamcctv.padang.go.id:3000/stream/DANNeXlN-GiLj-KfD8-v9oH-mjSbWoIQTSyW/channel/0/hlsll/live/index.m3u8", "location": "Kecamatan Kuranji", "province": "Sumatera Barat", "type": "HLS", "status": "verified"},
-        {"id": "pdg-kuranji-02", "name": "Kec. Kuranji 2", "url": "https://streamcctv.padang.go.id:3000/stream/kqVN4hT1-08hh-B85H-8dPY-OizTjUXgP88c/channel/0/hlsll/live/index.m3u8", "location": "Kecamatan Kuranji", "province": "Sumatera Barat", "type": "HLS", "status": "verified"},
-        {"id": "pdg-kuranji-03", "name": "Kec. Kuranji 3", "url": "https://streamcctv.padang.go.id:3000/stream/wt3IkEAG-M4Nr-ijzY-OvWq-nReq9PpzGAEy/channel/0/hlsll/live/index.m3u8", "location": "Kecamatan Kuranji", "province": "Sumatera Barat", "type": "HLS", "status": "verified"},
-        {"id": "pdg-bandarbuat-01", "name": "UPTD Pasar Bandar Buat 1", "url": "https://streamcctv.padang.go.id:3000/stream/JTeBW63A-JbNf-aCwi-2GKO-4XypAEmI0lTB/channel/0/hlsll/live/index.m3u8", "location": "UPTD Pasar Bandar Buat", "province": "Sumatera Barat", "type": "HLS", "status": "verified"},
-        {"id": "pdg-bandarbuat-02", "name": "UPTD Pasar Bandar Buat 2", "url": "https://streamcctv.padang.go.id:3000/stream/U5nRqozZ-ptJE-zMsg-jlcm-wIoEs1ZgQ9fT/channel/0/hlsll/live/index.m3u8", "location": "UPTD Pasar Bandar Buat", "province": "Sumatera Barat", "type": "HLS", "status": "verified"},
-        {"id": "pdg-bandarbuat-03", "name": "UPTD Pasar Bandar Buat 3", "url": "https://streamcctv.padang.go.id:3000/stream/l90euajC-qLnI-87fg-W9H7-XYS1vogJI34H/channel/0/hlsll/live/index.m3u8", "location": "UPTD Pasar Bandar Buat", "province": "Sumatera Barat", "type": "HLS", "status": "verified"},
-        {"id": "pdg-bandarbuat-04", "name": "UPTD Pasar Bandar Buat 4", "url": "https://streamcctv.padang.go.id:3000/stream/yoG5OeMU-oR9h-fIt4-vtyS-C3rtrmAIGn5s/channel/0/hlsll/live/index.m3u8", "location": "UPTD Pasar Bandar Buat", "province": "Sumatera Barat", "type": "HLS", "status": "verified"},
-        {"id": "pdg-pengambiran-01", "name": "Puskesmas Pengambiran 1", "url": "https://streamcctv.padang.go.id:3000/stream/1vnjguGe-UN9d-4dzN-rOY2-bVNfuCE1NKzV/channel/0/hlsll/live/index.m3u8", "location": "Puskesmas Pengambiran", "province": "Sumatera Barat", "type": "HLS", "status": "verified"},
-        {"id": "pdg-pengambiran-02", "name": "Puskesmas Pengambiran 2", "url": "https://streamcctv.padang.go.id:3000/stream/439lt9f8-WWTZ-kYCO-rksV-sHVUuNpwI8lG/channel/0/hlsll/live/index.m3u8", "location": "Puskesmas Pengambiran", "province": "Sumatera Barat", "type": "HLS", "status": "verified"},
-        {"id": "pdg-pengambiran-03", "name": "Puskesmas Pengambiran 3", "url": "https://streamcctv.padang.go.id:3000/stream/82tSVTiF-hD8Q-7Sid-H2yn-pCBy66zDL5M9/channel/0/hlsll/live/index.m3u8", "location": "Puskesmas Pengambiran", "province": "Sumatera Barat", "type": "HLS", "status": "verified"},
-        {"id": "pdg-pengambiran-04", "name": "Puskesmas Pengambiran 4", "url": "https://streamcctv.padang.go.id:3000/stream/ghMDBT5g-apUm-k3zl-vQh3-bCBMljcNhDs4/channel/0/hlsll/live/index.m3u8", "location": "Puskesmas Pengambiran", "province": "Sumatera Barat", "type": "HLS", "status": "verified"},
-        {"id": "pdg-pemancungan-01", "name": "Puskesmas Pemancungan 1", "url": "https://streamcctv.padang.go.id:3000/stream/BvkRcg6x-iAEe-oL0A-UFqk-NhVythgOra3x/channel/0/hlsll/live/index.m3u8", "location": "Puskesmas Pemancungan", "province": "Sumatera Barat", "type": "HLS", "status": "verified"},
-        {"id": "pdg-pemancungan-02", "name": "Puskesmas Pemancungan 2", "url": "https://streamcctv.padang.go.id:3000/stream/CN9uygIX-8h5q-rAIw-x5zR-3NT6P4MPduuO/channel/0/hlsll/live/index.m3u8", "location": "Puskesmas Pemancungan", "province": "Sumatera Barat", "type": "HLS", "status": "verified"},
-        {"id": "pdg-mpp-01", "name": "MPP Plaza Andalas 1", "url": "https://streamcctv.padang.go.id:3000/stream/EbjNcrLc-dwc7-nTcp-6BDo-21RlOefC33gs/channel/0/hlsll/live/index.m3u8", "location": "MPP Plaza Andalas", "province": "Sumatera Barat", "type": "HLS", "status": "verified"},
-        {"id": "pdg-mpp-02", "name": "MPP Plaza Andalas 2", "url": "https://streamcctv.padang.go.id:3000/stream/VRRT6WdZ-hPxA-cOE3-xnWd-0Ly6xYi3ImYX/channel/0/hlsll/live/index.m3u8", "location": "MPP Plaza Andalas", "province": "Sumatera Barat", "type": "HLS", "status": "verified"},
-        {"id": "pdg-bapenda-01", "name": "BAPENDA Padang", "url": "https://streamcctv.padang.go.id:3000/stream/dou2UFBz-QFaX-J6ac-IWxD-x7Y2zDyH4rgO/channel/0/hlsll/live/index.m3u8", "location": "BAPENDA", "province": "Sumatera Barat", "type": "HLS", "status": "verified"},
-        {"id": "pdg-pantai-01", "name": "Pantai Padang 1", "url": "https://streamcctv.padang.go.id:3000/stream/IuGg2t6j-MpkU-2iSx-ysfs-EJFsNXJmCLph/channel/0/hlsll/live/index.m3u8", "location": "Pantai Padang", "province": "Sumatera Barat", "type": "HLS", "status": "verified"},
-        {"id": "pdg-pantai-02", "name": "Pantai Padang 2", "url": "https://streamcctv.padang.go.id:3000/stream/EkxXZHHp-cnNe-iHdQ-nTuJ-9gLkDScWQlis/channel/0/hlsll/live/index.m3u8", "location": "Pantai Padang", "province": "Sumatera Barat", "type": "HLS", "status": "verified"},
-        {"id": "pdg-ulakkarang-01", "name": "Puskesmas Ulak Karang 1", "url": "https://streamcctv.padang.go.id:3000/stream/uRkmNtLk-CUZz-nxUY-bFeS-C6FtmRZSKBMf/channel/0/hlsll/live/index.m3u8", "location": "Puskesmas Ulak Karang", "province": "Sumatera Barat", "type": "HLS", "status": "verified"},
-        {"id": "pdg-ulakkarang-02", "name": "Puskesmas Ulak Karang 2", "url": "https://streamcctv.padang.go.id:3000/stream/TDuUtIxG-z4eP-9cLi-zWYN-I91O6KeSXeJX/channel/0/hlsll/live/index.m3u8", "location": "Puskesmas Ulak Karang", "province": "Sumatera Barat", "type": "HLS", "status": "verified"}
+        {
+          "id": "pdg-alai-01",
+          "name": "UPTD Pasar Alai 1",
+          "url": "https://streamcctv.padang.go.id:3000/stream/8s3Tozcz-txQo-Tnb8-AF6r-49WaCG3aP2is/channel/0/hlsll/live/index.m3u8",
+          "location": "UPTD Pasar Alai",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pdg-alai-02",
+          "name": "UPTD Pasar Alai 2",
+          "url": "https://streamcctv.padang.go.id:3000/stream/HaA7Kyfr-kD8H-8Das-L8Xi-KAbCnhJOIj4r/channel/0/hlsll/live/index.m3u8",
+          "location": "UPTD Pasar Alai",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pdg-alai-03",
+          "name": "UPTD Pasar Alai 3",
+          "url": "https://streamcctv.padang.go.id:3000/stream/gbDCn1H5-5O1X-nGiw-oFbk-hoi8iccOfAyf/channel/0/hlsll/live/index.m3u8",
+          "location": "UPTD Pasar Alai",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pdg-alai-04",
+          "name": "UPTD Pasar Alai 4",
+          "url": "https://streamcctv.padang.go.id:3000/stream/tswPljNS-izXr-70K4-T0AB-wBcTsNuePkQy/channel/0/hlsll/live/index.m3u8",
+          "location": "UPTD Pasar Alai",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pdg-kototangah-01",
+          "name": "Kec. Koto Tangah 1",
+          "url": "https://streamcctv.padang.go.id:3000/stream/6PWMjJyt-eUNx-wJGc-lP5b-0j5VsLzgY8s3/channel/0/hlsll/live/index.m3u8",
+          "location": "Kecamatan Koto Tangah",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pdg-kototangah-02",
+          "name": "Kec. Koto Tangah 2",
+          "url": "https://streamcctv.padang.go.id:3000/stream/BblFUpGh-3gdz-zIy3-zZYm-aLTo50PkjI7S/channel/0/hlsll/live/index.m3u8",
+          "location": "Kecamatan Koto Tangah",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pdg-kototangah-03",
+          "name": "Kec. Koto Tangah 3",
+          "url": "https://streamcctv.padang.go.id:3000/stream/ZJnbOXDC-JMGk-Xwyg-xOTr-9rcRImuRytWa/channel/0/hlsll/live/index.m3u8",
+          "location": "Kecamatan Koto Tangah",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pdg-balaikota-01",
+          "name": "Balaikota - Belakang Pos Masuk",
+          "url": "https://streamcctv.padang.go.id:3000/stream/wKejugE6-n9TW-Qxl1-tsE0-tbZ6BE0kBS2T/channel/0/hlsll/live/index.m3u8",
+          "location": "Balaikota Padang",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pdg-balaikota-02",
+          "name": "Balaikota - Bundaran",
+          "url": "https://streamcctv.padang.go.id:3000/stream/rFcDZXdD-eg40-9TI8-ch2t-T7XDYGwi5bje/channel/0/hlsll/live/index.m3u8",
+          "location": "Balaikota Padang",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pdg-balaikota-03",
+          "name": "Balaikota - Gardu PLN",
+          "url": "https://streamcctv.padang.go.id:3000/stream/o31q5yaQ-X9mG-LLb2-ZeKu-XnUTwcdI77iD/channel/0/hlsll/live/index.m3u8",
+          "location": "Balaikota Padang",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pdg-balaikota-04",
+          "name": "Balaikota - Gerbang Masuk",
+          "url": "https://streamcctv.padang.go.id:3000/stream/eapqWwwq-Zrt5-RZjS-ou4E-aEZRybsjb1MN/channel/0/hlsll/live/index.m3u8",
+          "location": "Balaikota Padang",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pdg-balaikota-05",
+          "name": "Balaikota - Lapangan Apeksi",
+          "url": "https://streamcctv.padang.go.id:3000/stream/rnl0x2Ip-TMJz-nAud-ZdCX-ILoj6TqkISWP/channel/0/hlsll/live/index.m3u8",
+          "location": "Balaikota Padang",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pdg-balaikota-06",
+          "name": "Balaikota - Lapangan Apel",
+          "url": "https://streamcctv.padang.go.id:3000/stream/YPINFGp4-kY32-VwVF-VcFl-ZCiK0Gqe1Iud/channel/0/hlsll/live/index.m3u8",
+          "location": "Balaikota Padang",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pdg-balaikota-07",
+          "name": "Balaikota - Pintu Keluar",
+          "url": "https://streamcctv.padang.go.id:3000/stream/oenBR9SL-2hAp-HFPP-30KG-sjLChXQ9pyDj/channel/0/hlsll/live/index.m3u8",
+          "location": "Balaikota Padang",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pdg-nanggalo-01",
+          "name": "UPTD Pasar Nanggalo 1",
+          "url": "https://streamcctv.padang.go.id:3000/stream/YaGqI6yZ-shWQ-dcj4-Knxf-gpqNhH5664XL/channel/0/hlsll/live/index.m3u8",
+          "location": "UPTD Pasar Nanggalo",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pdg-nanggalo-02",
+          "name": "UPTD Pasar Nanggalo 2",
+          "url": "https://streamcctv.padang.go.id:3000/stream/DKYYSz9I-TifQ-AMEx-ODQ0-SMnaxa25oFHu/channel/0/hlsll/live/index.m3u8",
+          "location": "UPTD Pasar Nanggalo",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pdg-nanggalo-03",
+          "name": "UPTD Pasar Nanggalo 3",
+          "url": "https://streamcctv.padang.go.id:3000/stream/OjEAGH6L-kVMK-j6q8-UEde-Cmub6yVqBEio/channel/0/hlsll/live/index.m3u8",
+          "location": "UPTD Pasar Nanggalo",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pdg-nanggalo-04",
+          "name": "UPTD Pasar Nanggalo 4",
+          "url": "https://streamcctv.padang.go.id:3000/stream/ITYquU2X-L23y-4CWs-JhhL-A69xcNtwkG1T/channel/0/hlsll/live/index.m3u8",
+          "location": "UPTD Pasar Nanggalo",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pdg-belimbing-01",
+          "name": "UPTD Pasar Belimbing 1",
+          "url": "https://streamcctv.padang.go.id:3000/stream/Ilnm4lTw-fp5C-EtQn-SOqq-4RYFC3t6XosT/channel/0/hlsll/live/index.m3u8",
+          "location": "UPTD Pasar Belimbing",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pdg-belimbing-02",
+          "name": "UPTD Pasar Belimbing 2",
+          "url": "https://streamcctv.padang.go.id:3000/stream/S1SEA7I7-HIw2-WwG5-9qKn-fLAfNk9ni7qI/channel/0/hlsll/live/index.m3u8",
+          "location": "UPTD Pasar Belimbing",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pdg-belimbing-03",
+          "name": "UPTD Pasar Belimbing 3",
+          "url": "https://streamcctv.padang.go.id:3000/stream/bk53IoWu-Ehxi-N4ZP-RzQ7-xbivBJ1fbCLb/channel/0/hlsll/live/index.m3u8",
+          "location": "UPTD Pasar Belimbing",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pdg-belimbing-04",
+          "name": "UPTD Pasar Belimbing 4",
+          "url": "https://streamcctv.padang.go.id:3000/stream/RSZskmUe-eKNz-g1B6-K8Kr-Wi6n7o75LxSH/channel/0/hlsll/live/index.m3u8",
+          "location": "UPTD Pasar Belimbing",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pdg-kuranji-01",
+          "name": "Kec. Kuranji 1",
+          "url": "https://streamcctv.padang.go.id:3000/stream/DANNeXlN-GiLj-KfD8-v9oH-mjSbWoIQTSyW/channel/0/hlsll/live/index.m3u8",
+          "location": "Kecamatan Kuranji",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pdg-kuranji-02",
+          "name": "Kec. Kuranji 2",
+          "url": "https://streamcctv.padang.go.id:3000/stream/kqVN4hT1-08hh-B85H-8dPY-OizTjUXgP88c/channel/0/hlsll/live/index.m3u8",
+          "location": "Kecamatan Kuranji",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pdg-kuranji-03",
+          "name": "Kec. Kuranji 3",
+          "url": "https://streamcctv.padang.go.id:3000/stream/wt3IkEAG-M4Nr-ijzY-OvWq-nReq9PpzGAEy/channel/0/hlsll/live/index.m3u8",
+          "location": "Kecamatan Kuranji",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pdg-bandarbuat-01",
+          "name": "UPTD Pasar Bandar Buat 1",
+          "url": "https://streamcctv.padang.go.id:3000/stream/JTeBW63A-JbNf-aCwi-2GKO-4XypAEmI0lTB/channel/0/hlsll/live/index.m3u8",
+          "location": "UPTD Pasar Bandar Buat",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pdg-bandarbuat-02",
+          "name": "UPTD Pasar Bandar Buat 2",
+          "url": "https://streamcctv.padang.go.id:3000/stream/U5nRqozZ-ptJE-zMsg-jlcm-wIoEs1ZgQ9fT/channel/0/hlsll/live/index.m3u8",
+          "location": "UPTD Pasar Bandar Buat",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pdg-bandarbuat-03",
+          "name": "UPTD Pasar Bandar Buat 3",
+          "url": "https://streamcctv.padang.go.id:3000/stream/l90euajC-qLnI-87fg-W9H7-XYS1vogJI34H/channel/0/hlsll/live/index.m3u8",
+          "location": "UPTD Pasar Bandar Buat",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pdg-bandarbuat-04",
+          "name": "UPTD Pasar Bandar Buat 4",
+          "url": "https://streamcctv.padang.go.id:3000/stream/yoG5OeMU-oR9h-fIt4-vtyS-C3rtrmAIGn5s/channel/0/hlsll/live/index.m3u8",
+          "location": "UPTD Pasar Bandar Buat",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pdg-pengambiran-01",
+          "name": "Puskesmas Pengambiran 1",
+          "url": "https://streamcctv.padang.go.id:3000/stream/1vnjguGe-UN9d-4dzN-rOY2-bVNfuCE1NKzV/channel/0/hlsll/live/index.m3u8",
+          "location": "Puskesmas Pengambiran",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pdg-pengambiran-02",
+          "name": "Puskesmas Pengambiran 2",
+          "url": "https://streamcctv.padang.go.id:3000/stream/439lt9f8-WWTZ-kYCO-rksV-sHVUuNpwI8lG/channel/0/hlsll/live/index.m3u8",
+          "location": "Puskesmas Pengambiran",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pdg-pengambiran-03",
+          "name": "Puskesmas Pengambiran 3",
+          "url": "https://streamcctv.padang.go.id:3000/stream/82tSVTiF-hD8Q-7Sid-H2yn-pCBy66zDL5M9/channel/0/hlsll/live/index.m3u8",
+          "location": "Puskesmas Pengambiran",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pdg-pengambiran-04",
+          "name": "Puskesmas Pengambiran 4",
+          "url": "https://streamcctv.padang.go.id:3000/stream/ghMDBT5g-apUm-k3zl-vQh3-bCBMljcNhDs4/channel/0/hlsll/live/index.m3u8",
+          "location": "Puskesmas Pengambiran",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pdg-pemancungan-01",
+          "name": "Puskesmas Pemancungan 1",
+          "url": "https://streamcctv.padang.go.id:3000/stream/BvkRcg6x-iAEe-oL0A-UFqk-NhVythgOra3x/channel/0/hlsll/live/index.m3u8",
+          "location": "Puskesmas Pemancungan",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pdg-pemancungan-02",
+          "name": "Puskesmas Pemancungan 2",
+          "url": "https://streamcctv.padang.go.id:3000/stream/CN9uygIX-8h5q-rAIw-x5zR-3NT6P4MPduuO/channel/0/hlsll/live/index.m3u8",
+          "location": "Puskesmas Pemancungan",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pdg-mpp-01",
+          "name": "MPP Plaza Andalas 1",
+          "url": "https://streamcctv.padang.go.id:3000/stream/EbjNcrLc-dwc7-nTcp-6BDo-21RlOefC33gs/channel/0/hlsll/live/index.m3u8",
+          "location": "MPP Plaza Andalas",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pdg-mpp-02",
+          "name": "MPP Plaza Andalas 2",
+          "url": "https://streamcctv.padang.go.id:3000/stream/VRRT6WdZ-hPxA-cOE3-xnWd-0Ly6xYi3ImYX/channel/0/hlsll/live/index.m3u8",
+          "location": "MPP Plaza Andalas",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pdg-bapenda-01",
+          "name": "BAPENDA Padang",
+          "url": "https://streamcctv.padang.go.id:3000/stream/dou2UFBz-QFaX-J6ac-IWxD-x7Y2zDyH4rgO/channel/0/hlsll/live/index.m3u8",
+          "location": "BAPENDA",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pdg-pantai-01",
+          "name": "Pantai Padang 1",
+          "url": "https://streamcctv.padang.go.id:3000/stream/IuGg2t6j-MpkU-2iSx-ysfs-EJFsNXJmCLph/channel/0/hlsll/live/index.m3u8",
+          "location": "Pantai Padang",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pdg-pantai-02",
+          "name": "Pantai Padang 2",
+          "url": "https://streamcctv.padang.go.id:3000/stream/EkxXZHHp-cnNe-iHdQ-nTuJ-9gLkDScWQlis/channel/0/hlsll/live/index.m3u8",
+          "location": "Pantai Padang",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pdg-ulakkarang-01",
+          "name": "Puskesmas Ulak Karang 1",
+          "url": "https://streamcctv.padang.go.id:3000/stream/uRkmNtLk-CUZz-nxUY-bFeS-C6FtmRZSKBMf/channel/0/hlsll/live/index.m3u8",
+          "location": "Puskesmas Ulak Karang",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pdg-ulakkarang-02",
+          "name": "Puskesmas Ulak Karang 2",
+          "url": "https://streamcctv.padang.go.id:3000/stream/TDuUtIxG-z4eP-9cLi-zWYN-I91O6KeSXeJX/channel/0/hlsll/live/index.m3u8",
+          "location": "Puskesmas Ulak Karang",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        }
       ]
     },
     {
@@ -61,14 +397,78 @@
       "province": "Sumatera Barat",
       "source": "live.pesisirselatankab.go.id",
       "streams": [
-        {"id": "pessel-carocok-01", "name": "Pantai Carocok 1", "url": "https://live.pesisirselatankab.go.id/6c63aa71866b1653ffc8b4746e9bb02b/hls/kominfo/2qy20XfgZX/s.m3u8", "location": "Pantai Carocok", "province": "Sumatera Barat", "type": "HLS", "status": "verified"},
-        {"id": "pessel-carocok-02", "name": "Pantai Carocok 2", "url": "https://live.pesisirselatankab.go.id/6c63aa71866b1653ffc8b4746e9bb02b/hls/kominfo/YAdOkhEh2E/s.m3u8", "location": "Pantai Carocok", "province": "Sumatera Barat", "type": "HLS", "status": "verified"},
-        {"id": "pessel-carocok-03", "name": "Pantai Carocok 3 (4K)", "url": "https://live.pesisirselatankab.go.id/6c63aa71866b1653ffc8b4746e9bb02b/hls/kominfo/Ts3N3gBcqz/s.m3u8", "location": "Pantai Carocok", "province": "Sumatera Barat", "type": "HLS", "status": "verified"},
-        {"id": "pessel-masjid-01", "name": "Mesjid Terapung (4K)", "url": "https://live.pesisirselatankab.go.id/6c63aa71866b1653ffc8b4746e9bb02b/hls/kominfo/dXr6jrlx9s/s.m3u8", "location": "Mesjid Terapung", "province": "Sumatera Barat", "type": "HLS", "status": "verified"},
-        {"id": "pessel-spora-01", "name": "Taman Spora 1", "url": "https://live.pesisirselatankab.go.id/6c63aa71866b1653ffc8b4746e9bb02b/hls/kominfo/Vy91pQ56X7/s.m3u8", "location": "Taman Spora", "province": "Sumatera Barat", "type": "HLS", "status": "offline"},
-        {"id": "pessel-spora-02", "name": "Taman Spora 2", "url": "https://live.pesisirselatankab.go.id/6c63aa71866b1653ffc8b4746e9bb02b/hls/kominfo/m7cQGqqNKo/s.m3u8", "location": "Taman Spora", "province": "Sumatera Barat", "type": "HLS", "status": "offline"},
-        {"id": "pessel-spora-03", "name": "Taman Spora 3", "url": "https://live.pesisirselatankab.go.id/6c63aa71866b1653ffc8b4746e9bb02b/hls/kominfo/9eBO8rHjiu/s.m3u8", "location": "Taman Spora", "province": "Sumatera Barat", "type": "HLS", "status": "offline"},
-        {"id": "pessel-batas-01", "name": "Batas Kota 1", "url": "https://live.pesisirselatankab.go.id/6c63aa71866b1653ffc8b4746e9bb02b/hls/kominfo/ttygSs99dy/s.m3u8", "location": "Tugu Batas Kota", "province": "Sumatera Barat", "type": "HLS", "status": "offline"}
+        {
+          "id": "pessel-carocok-01",
+          "name": "Pantai Carocok 1",
+          "url": "https://live.pesisirselatankab.go.id/6c63aa71866b1653ffc8b4746e9bb02b/hls/kominfo/2qy20XfgZX/s.m3u8",
+          "location": "Pantai Carocok",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "offline"
+        },
+        {
+          "id": "pessel-carocok-02",
+          "name": "Pantai Carocok 2",
+          "url": "https://live.pesisirselatankab.go.id/6c63aa71866b1653ffc8b4746e9bb02b/hls/kominfo/YAdOkhEh2E/s.m3u8",
+          "location": "Pantai Carocok",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "offline"
+        },
+        {
+          "id": "pessel-carocok-03",
+          "name": "Pantai Carocok 3 (4K)",
+          "url": "https://live.pesisirselatankab.go.id/6c63aa71866b1653ffc8b4746e9bb02b/hls/kominfo/Ts3N3gBcqz/s.m3u8",
+          "location": "Pantai Carocok",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "offline"
+        },
+        {
+          "id": "pessel-masjid-01",
+          "name": "Mesjid Terapung (4K)",
+          "url": "https://live.pesisirselatankab.go.id/6c63aa71866b1653ffc8b4746e9bb02b/hls/kominfo/dXr6jrlx9s/s.m3u8",
+          "location": "Mesjid Terapung",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "offline"
+        },
+        {
+          "id": "pessel-spora-01",
+          "name": "Taman Spora 1",
+          "url": "https://live.pesisirselatankab.go.id/6c63aa71866b1653ffc8b4746e9bb02b/hls/kominfo/Vy91pQ56X7/s.m3u8",
+          "location": "Taman Spora",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "offline"
+        },
+        {
+          "id": "pessel-spora-02",
+          "name": "Taman Spora 2",
+          "url": "https://live.pesisirselatankab.go.id/6c63aa71866b1653ffc8b4746e9bb02b/hls/kominfo/m7cQGqqNKo/s.m3u8",
+          "location": "Taman Spora",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "offline"
+        },
+        {
+          "id": "pessel-spora-03",
+          "name": "Taman Spora 3",
+          "url": "https://live.pesisirselatankab.go.id/6c63aa71866b1653ffc8b4746e9bb02b/hls/kominfo/9eBO8rHjiu/s.m3u8",
+          "location": "Taman Spora",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "offline"
+        },
+        {
+          "id": "pessel-batas-01",
+          "name": "Batas Kota 1",
+          "url": "https://live.pesisirselatankab.go.id/6c63aa71866b1653ffc8b4746e9bb02b/hls/kominfo/ttygSs99dy/s.m3u8",
+          "location": "Tugu Batas Kota",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "offline"
+        }
       ]
     },
     {
@@ -77,8 +477,1004 @@
       "province": "Jawa Tengah",
       "source": "youtube.com",
       "streams": [
-        {"id": "dmk-yt-01", "name": "CCTV Demak Live 1", "url": "https://www.youtube.com/embed/NzGUHS2w-Bk", "location": "Kabupaten Demak", "province": "Jawa Tengah", "type": "YouTube", "status": "verified"},
-        {"id": "dmk-yt-02", "name": "CCTV Demak Live 2", "url": "https://www.youtube.com/embed/aboCZ7gkclk", "location": "Kabupaten Demak", "province": "Jawa Tengah", "type": "YouTube", "status": "verified"}
+        {
+          "id": "dmk-yt-01",
+          "name": "CCTV Demak Live 1",
+          "url": "https://www.youtube.com/embed/NzGUHS2w-Bk",
+          "location": "Kabupaten Demak",
+          "province": "Jawa Tengah",
+          "type": "YouTube",
+          "status": "verified"
+        },
+        {
+          "id": "dmk-yt-02",
+          "name": "CCTV Demak Live 2",
+          "url": "https://www.youtube.com/embed/aboCZ7gkclk",
+          "location": "Kabupaten Demak",
+          "province": "Jawa Tengah",
+          "type": "YouTube",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "summalkot-solok",
+      "name": "Kota Solok",
+      "province": "Sumatera Barat",
+      "source": "cctv.solokkota.go.id",
+      "location": "Solok",
+      "coordinates": {
+        "lat": -0.787,
+        "long": 100.648
+      },
+      "streams": [
+        {
+          "id": "sol-sry-01",
+          "kode": "SRY01",
+          "name": "Simpang Surya 1",
+          "url": "https://cctv.solokkota.go.id/dzangPmUdufLge4NPUBaUcS7hhC4mn/hls/EvK5Hygy0I/wGQCDSehHZ/s.m3u8",
+          "location": "Simpang Surya",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "sol-sry-02",
+          "kode": "SRY02",
+          "name": "Simpang Surya 2",
+          "url": "https://cctv.solokkota.go.id/dzangPmUdufLge4NPUBaUcS7hhC4mn/hls/EvK5Hygy0I/RRZ8t7eDoj/s.m3u8",
+          "location": "Simpang Surya",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "sol-tam-01",
+          "kode": "TAM01",
+          "name": "Kamera 1 Tamkot",
+          "url": "https://cctv.solokkota.go.id/dzangPmUdufLge4NPUBaUcS7hhC4mn/hls/EvK5Hygy0I/1HeP8CqelC/s.m3u8",
+          "location": "Taman Kota",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "sol-tam-02",
+          "kode": "TAM02",
+          "name": "Kamera 2 Tamkot",
+          "url": "https://cctv.solokkota.go.id/dzangPmUdufLge4NPUBaUcS7hhC4mn/hls/EvK5Hygy0I/w7yqaxXcMN/s.m3u8",
+          "location": "Taman Kota",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "sol-tam-03",
+          "kode": "TAM03",
+          "name": "Kamera 3 Tamkot",
+          "url": "https://cctv.solokkota.go.id/dzangPmUdufLge4NPUBaUcS7hhC4mn/hls/EvK5Hygy0I/usxJ4SBBQm/s.m3u8",
+          "location": "Taman Kota",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "sol-dnp-01",
+          "kode": "DNP01",
+          "name": "Simpang Denpal 1",
+          "url": "https://cctv.solokkota.go.id/dzangPmUdufLge4NPUBaUcS7hhC4mn/hls/EvK5Hygy0I/d8r3Eiz0HR/s.m3u8",
+          "location": "Simpang Denpal",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "sol-dnp-02",
+          "kode": "DNP02",
+          "name": "Simpang Denpal 2",
+          "url": "https://cctv.solokkota.go.id/dzangPmUdufLge4NPUBaUcS7hhC4mn/hls/EvK5Hygy0I/rxYwsm9QxE/s.m3u8",
+          "location": "Simpang Denpal",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "sol-sgg-01",
+          "kode": "SGG01",
+          "name": "Simpang Sigege",
+          "url": "https://cctv.solokkota.go.id/dzangPmUdufLge4NPUBaUcS7hhC4mn/hls/EvK5Hygy0I/1EWWP3KUuH/s.m3u8",
+          "location": "Simpang Sigege",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "sol-pdu-01",
+          "kode": "PDU01",
+          "name": "Pandan Ujung",
+          "url": "https://cctv.solokkota.go.id/dzangPmUdufLge4NPUBaUcS7hhC4mn/hls/EvK5Hygy0I/vYLBXTKGU4/s.m3u8",
+          "location": "Pandan Ujung",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "sol-sly-01",
+          "kode": "SLY01",
+          "name": "Kamera 1 Batas Selayo",
+          "url": "https://cctv.solokkota.go.id/dzangPmUdufLge4NPUBaUcS7hhC4mn/hls/EvK5Hygy0I/NP1CmZyRwn/s.m3u8",
+          "location": "Batas Kota Selayo",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "sol-abc-01",
+          "kode": "ABC01",
+          "name": "Kamera 1 Simp Ambacang",
+          "url": "https://cctv.solokkota.go.id/dzangPmUdufLge4NPUBaUcS7hhC4mn/hls/EvK5Hygy0I/QL27Ntzsq0/s.m3u8",
+          "location": "Simpang Ambacang",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "sol-kmg-01",
+          "kode": "KMG01",
+          "name": "Simpang Kemenag",
+          "url": "https://cctv.solokkota.go.id/dzangPmUdufLge4NPUBaUcS7hhC4mn/hls/EvK5Hygy0I/JPK7VjJT29/s.m3u8",
+          "location": "Simpang Kemenag",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "sol-plg-01",
+          "kode": "PLG01",
+          "name": "Kamera 1 Taman Poliguna",
+          "url": "https://cctv.solokkota.go.id/dzangPmUdufLge4NPUBaUcS7hhC4mn/hls/EvK5Hygy0I/sc6gy5gpqR/s.m3u8",
+          "location": "Simpang Poliguna VI Suku",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "sol-rmb-01",
+          "kode": "RMB01",
+          "name": "Kamera 1 Simp Rumbio",
+          "url": "https://cctv.solokkota.go.id/dzangPmUdufLge4NPUBaUcS7hhC4mn/hls/EvK5Hygy0I/AH1QKjwNk6/s.m3u8",
+          "location": "Simpang Rumbio",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "sol-lng-01",
+          "kode": "LNG01",
+          "name": "Tugu Latsitarda Laing",
+          "url": "https://cctv.solokkota.go.id/dzangPmUdufLge4NPUBaUcS7hhC4mn/hls/EvK5Hygy0I/WsuKNR8XvU/s.m3u8",
+          "location": "Tugu Latsitarda Laing",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "sol-smp-01",
+          "kode": "SMP01",
+          "name": "Simpang SMPN 1",
+          "url": "https://cctv.solokkota.go.id/dzangPmUdufLge4NPUBaUcS7hhC4mn/hls/EvK5Hygy0I/0F8nAlc4MM/s.m3u8",
+          "location": "Simpang SMPN 1",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "sol-bkt-01",
+          "kode": "BKT01",
+          "name": "Gerbang Balai Kota Solok",
+          "url": "https://cctv.solokkota.go.id/dzangPmUdufLge4NPUBaUcS7hhC4mn/hls/EvK5Hygy0I/x7YnhOLdlN/s.m3u8",
+          "location": "Gerbang Balai Kota Solok",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "sol-sma-01",
+          "kode": "SMA01",
+          "name": "Simpang SMA Muhammadiyah",
+          "url": "https://cctv.solokkota.go.id/dzangPmUdufLge4NPUBaUcS7hhC4mn/hls/EvK5Hygy0I/2YMQFOF2ex/s.m3u8",
+          "location": "Simpang SMA Muhammadiyah",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "sol-bkt-02",
+          "kode": "RSU01",
+          "name": "RSUD Serambi Madinah",
+          "url": "https://cctv.solokkota.go.id/dzangPmUdufLge4NPUBaUcS7hhC4mn/hls/EvK5Hygy0I/b54OfjWyr1/s.m3u8",
+          "location": "RSUD Serambi Madinah",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "padang-panjang",
+      "name": "Kota Padang Panjang",
+      "province": "Sumatera Barat",
+      "source": "cctv.padangpanjang.go.id",
+      "streams": [
+        {
+          "id": "pp-1",
+          "name": "Kamera 1",
+          "url": "https://mtx.padangpanjang.go.id:3443/cam1/index.m3u8",
+          "location": "Simpang Serambi",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pp-2",
+          "name": "Kamera 1",
+          "url": "https://mtx.padangpanjang.go.id:3443/cam3/index.m3u8",
+          "location": "Simpang Ekor Lubuk",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pp-3",
+          "name": "Kamera 1",
+          "url": "https://mtx.padangpanjang.go.id:3443/cam4/index.m3u8",
+          "location": "Simpang MTSN Ganting",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pp-4",
+          "name": "Kamera 2",
+          "url": "https://mtx.padangpanjang.go.id:3443/cam5/index.m3u8",
+          "location": "Simpang MTSN Ganting",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pp-5",
+          "name": "Kamera 1",
+          "url": "https://mtx.padangpanjang.go.id:3443/cam6/index.m3u8",
+          "location": "Simpang Kacang Kayu",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pp-6",
+          "name": "Kamera 2",
+          "url": "https://mtx.padangpanjang.go.id:3443/cam7/index.m3u8",
+          "location": "Simpang Kacang Kayu",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pp-7",
+          "name": "Kamera 1",
+          "url": "https://mtx.padangpanjang.go.id:3443/cam8/index.m3u8",
+          "location": "Simpang AB Mart",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pp-8",
+          "name": "Kamera 2",
+          "url": "https://mtx.padangpanjang.go.id:3443/cam9/index.m3u8",
+          "location": "Simpang AB Mart",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pp-9",
+          "name": "Kamera 1",
+          "url": "https://mtx.padangpanjang.go.id:3443/cam10/index.m3u8",
+          "location": "Simpang PDAM",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pp-10",
+          "name": "Kamera 1",
+          "url": "https://mtx.padangpanjang.go.id:3443/cam11/index.m3u8",
+          "location": "Simpang PDAM",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pp-11",
+          "name": "Kamera 2",
+          "url": "https://mtx.padangpanjang.go.id:3443/cam12/index.m3u8",
+          "location": "Simpang SMPN 5",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pp-12",
+          "name": "Kamera 1",
+          "url": "https://mtx.padangpanjang.go.id:3443/cam13/index.m3u8",
+          "location": "Simpang 8",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pp-13",
+          "name": "Kamera 1",
+          "url": "https://mtx.padangpanjang.go.id:3443/cam14/index.m3u8",
+          "location": "Simpang 8",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pp-14",
+          "name": "Kamera 1",
+          "url": "https://mtx.padangpanjang.go.id:3443/cam15/index.m3u8",
+          "location": "Simpang Pasar",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pp-15",
+          "name": "Kamera 2",
+          "url": "https://mtx.padangpanjang.go.id:3443/cam2/index.m3u8",
+          "location": "Simpang M.Syafe'i",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pp-16",
+          "name": "Kamera 1",
+          "url": "https://mtx.padangpanjang.go.id:3443/cam15/index.m3u8",
+          "location": "Simpang Pasar",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "bukittinggi",
+      "name": "Kota Bukittinggi",
+      "province": "Sumatera Barat",
+      "source": "hls.bukittinggikota.go.id",
+      "location": "Bukittinggi",
+      "coordinates": {
+        "lat": -0.3106,
+        "long": 100.3758
+      },
+      "streams": [
+        {
+          "id": "bkt-01",
+          "name": "[D1]",
+          "url": "https://hls.bukittinggikota.go.id/hls1/S8CLldgSvMnakXwcqcfUXXHsV1V3D4/hls/vaGEV01I5C/cam1d1/s.m3u8",
+          "location": "Simpang Pasar Banto",
+          "latitude": -0.30225196,
+          "longitude": 100.37133447,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "bkt-02",
+          "name": "[D2]",
+          "url": "https://hls.bukittinggikota.go.id/hls1/S8CLldgSvMnakXwcqcfUXXHsV1V3D4/hls/vaGEV01I5C/cam1d2/s.m3u8",
+          "location": "Simpang BNI",
+          "latitude": -0.30606313,
+          "longitude": 100.37004971,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "bkt-03",
+          "name": "[D4]",
+          "url": "https://hls.bukittinggikota.go.id/hls1/S8CLldgSvMnakXwcqcfUXXHsV1V3D4/hls/vaGEV01I5C/cam1d4/s.m3u8",
+          "location": "Batas Kota Birugo",
+          "latitude": -0.32320081,
+          "longitude": 100.37902764,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "bkt-04",
+          "name": "[D45]",
+          "url": "https://hls.bukittinggikota.go.id/hls2/1JsXXZ1uXKOKRw26u67F4mrsN3bTYI/hls/5uGBKQdmwh/cam1d45/s.m3u8",
+          "location": "Batas Kota Birugo",
+          "latitude": -0.32320081,
+          "longitude": 100.37902764,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "bkt-05",
+          "name": "[D5]",
+          "url": "https://hls.bukittinggikota.go.id/hls1/S8CLldgSvMnakXwcqcfUXXHsV1V3D4/hls/vaGEV01I5C/cam1d5/s.m3u8",
+          "location": "Simpang Aur",
+          "latitude": -0.31391043,
+          "longitude": 100.38474756,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "bkt-06",
+          "name": "[D6]",
+          "url": "https://hls.bukittinggikota.go.id/hls1/S8CLldgSvMnakXwcqcfUXXHsV1V3D4/hls/vaGEV01I5C/cam1d6/s.m3u8",
+          "location": "Lapangan Kantin",
+          "latitude": -0.31273898,
+          "longitude": 100.37293334,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "bkt-07",
+          "name": "[D7]",
+          "url": "https://hls.bukittinggikota.go.id/hls1/S8CLldgSvMnakXwcqcfUXXHsV1V3D4/hls/vaGEV01I5C/cam1d7/s.m3u8",
+          "location": "Lapangan Kantin",
+          "latitude": -0.31273898,
+          "longitude": 100.37293334,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "bkt-08",
+          "name": "[D8]",
+          "url": "https://hls.bukittinggikota.go.id/hls1/S8CLldgSvMnakXwcqcfUXXHsV1V3D4/hls/vaGEV01I5C/cam1d8/s.m3u8",
+          "location": "Lapangan Kantin",
+          "latitude": -0.31273898,
+          "longitude": 100.37293334,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "bkt-09",
+          "name": "[D43]",
+          "url": "https://hls.bukittinggikota.go.id/hls2/1JsXXZ1uXKOKRw26u67F4mrsN3bTYI/hls/5uGBKQdmwh/cam1d43/s.m3u8",
+          "location": "Lapangan Kantin",
+          "latitude": -0.31273898,
+          "longitude": 100.37293334,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "bkt-10",
+          "name": "[D44]",
+          "url": "https://hls.bukittinggikota.go.id/hls2/1JsXXZ1uXKOKRw26u67F4mrsN3bTYI/hls/5uGBKQdmwh/cam1d44/s.m3u8",
+          "location": "Lapangan Kantin",
+          "latitude": -0.31273898,
+          "longitude": 100.37293334,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "bkt-11",
+          "name": "[D9]",
+          "url": "https://hls.bukittinggikota.go.id/hls1/S8CLldgSvMnakXwcqcfUXXHsV1V3D4/hls/vaGEV01I5C/cam1d9/s.m3u8",
+          "location": "Simpang Surau Gadang",
+          "latitude": -0.2913692,
+          "longitude": 100.37513712,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "bkt-12",
+          "name": "[D25]",
+          "url": "https://hls.bukittinggikota.go.id/hls1/S8CLldgSvMnakXwcqcfUXXHsV1V3D4/hls/vaGEV01I5C/cam1d25/s.m3u8",
+          "location": "Simpang Surau Gadang",
+          "latitude": -0.2913692,
+          "longitude": 100.37513712,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "bkt-13",
+          "name": "[D10]",
+          "url": "https://hls.bukittinggikota.go.id/hls1/S8CLldgSvMnakXwcqcfUXXHsV1V3D4/hls/vaGEV01I5C/cam1d10/s.m3u8",
+          "location": "Simpang Kangkuang",
+          "latitude": -0.30819098,
+          "longitude": 100.37093146,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "bkt-14",
+          "name": "[D16]",
+          "url": "https://hls.bukittinggikota.go.id/hls2/1JsXXZ1uXKOKRw26u67F4mrsN3bTYI/hls/5uGBKQdmwh/cam2d16/s.m3u8",
+          "location": "Simpang Kangkuang",
+          "latitude": -0.30819098,
+          "longitude": 100.37093146,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "bkt-15",
+          "name": "[D11]",
+          "url": "https://hls.bukittinggikota.go.id/hls1/S8CLldgSvMnakXwcqcfUXXHsV1V3D4/hls/vaGEV01I5C/cam1d11/s.m3u8",
+          "location": "Simpang Depan DPRD",
+          "latitude": -0.30698608,
+          "longitude": 100.36968903,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "bkt-16",
+          "name": "[D12]",
+          "url": "https://hls.bukittinggikota.go.id/hls1/S8CLldgSvMnakXwcqcfUXXHsV1V3D4/hls/vaGEV01I5C/cam1d12/s.m3u8",
+          "location": "Panorama",
+          "latitude": -0.30749037,
+          "longitude": 100.36618364,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "bkt-17",
+          "name": "[D41]",
+          "url": "https://hls.bukittinggikota.go.id/hls2/1JsXXZ1uXKOKRw26u67F4mrsN3bTYI/hls/5uGBKQdmwh/cam1d41/s.m3u8",
+          "location": "Panorama",
+          "latitude": -0.30749037,
+          "longitude": 100.36618364,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "bkt-18",
+          "name": "[D13]",
+          "url": "https://hls.bukittinggikota.go.id/hls1/S8CLldgSvMnakXwcqcfUXXHsV1V3D4/hls/vaGEV01I5C/cam1d13/s.m3u8",
+          "location": "Simpang Gaduik",
+          "latitude": -0.27960258,
+          "longitude": 100.36592863,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "bkt-19",
+          "name": "[D14]",
+          "url": "https://hls.bukittinggikota.go.id/hls1/S8CLldgSvMnakXwcqcfUXXHsV1V3D4/hls/vaGEV01I5C/cam1d14/s.m3u8",
+          "location": "Simpang Tembok",
+          "latitude": -0.2992926,
+          "longitude": 100.36861106,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "bkt-20",
+          "name": "[D15]",
+          "url": "https://hls.bukittinggikota.go.id/hls1/S8CLldgSvMnakXwcqcfUXXHsV1V3D4/hls/vaGEV01I5C/cam1d15/s.m3u8",
+          "location": "Simpang Tembok",
+          "latitude": -0.2992926,
+          "longitude": 100.36861106,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "bkt-21",
+          "name": "[D16]",
+          "url": "https://hls.bukittinggikota.go.id/hls1/S8CLldgSvMnakXwcqcfUXXHsV1V3D4/hls/vaGEV01I5C/cam1d16/s.m3u8",
+          "location": "Simpang Tembok",
+          "latitude": -0.2992926,
+          "longitude": 100.36861106,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "bkt-22",
+          "name": "[D17]",
+          "url": "https://hls.bukittinggikota.go.id/hls1/S8CLldgSvMnakXwcqcfUXXHsV1V3D4/hls/vaGEV01I5C/cam1d17/s.m3u8",
+          "location": "Jam Gadang",
+          "latitude": -0.30516046,
+          "longitude": 100.36954044,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "bkt-23",
+          "name": "[D18]",
+          "url": "https://hls.bukittinggikota.go.id/hls1/S8CLldgSvMnakXwcqcfUXXHsV1V3D4/hls/vaGEV01I5C/cam1d18/s.m3u8",
+          "location": "Jam Gadang",
+          "latitude": -0.30516046,
+          "longitude": 100.36954044,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "bkt-24",
+          "name": "[D19]",
+          "url": "https://hls.bukittinggikota.go.id/hls1/S8CLldgSvMnakXwcqcfUXXHsV1V3D4/hls/vaGEV01I5C/cam1d19/s.m3u8",
+          "location": "Simpang Garegeh",
+          "latitude": -0.29638734,
+          "longitude": 100.39201784,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "bkt-25",
+          "name": "[D20]",
+          "url": "https://hls.bukittinggikota.go.id/hls1/S8CLldgSvMnakXwcqcfUXXHsV1V3D4/hls/vaGEV01I5C/cam1d20/s.m3u8",
+          "location": "Simpang Garegeh",
+          "latitude": -0.29638734,
+          "longitude": 100.39201784,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "bkt-26",
+          "name": "[D22]",
+          "url": "https://hls.bukittinggikota.go.id/hls1/S8CLldgSvMnakXwcqcfUXXHsV1V3D4/hls/vaGEV01I5C/cam1d22/s.m3u8",
+          "location": "Simpang Manggis",
+          "latitude": -0.29866453,
+          "longitude": 100.37901122,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "bkt-27",
+          "name": "[D23]",
+          "url": "https://hls.bukittinggikota.go.id/hls1/S8CLldgSvMnakXwcqcfUXXHsV1V3D4/hls/vaGEV01I5C/cam1d23/s.m3u8",
+          "location": "Simpang Manggis",
+          "latitude": -0.29866453,
+          "longitude": 100.37901122,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "bkt-28",
+          "name": "[D24]",
+          "url": "https://hls.bukittinggikota.go.id/hls1/S8CLldgSvMnakXwcqcfUXXHsV1V3D4/hls/vaGEV01I5C/cam1d24/s.m3u8",
+          "location": "Simpang Manggis",
+          "latitude": -0.29866453,
+          "longitude": 100.37901122,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "bkt-29",
+          "name": "[D27]",
+          "url": "https://hls.bukittinggikota.go.id/hls1/S8CLldgSvMnakXwcqcfUXXHsV1V3D4/hls/vaGEV01I5C/cam1d27/s.m3u8",
+          "location": "Simpang Yarsi",
+          "latitude": -0.31125679,
+          "longitude": 100.37230249,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "bkt-30",
+          "name": "[D36]",
+          "url": "https://hls.bukittinggikota.go.id/hls2/1JsXXZ1uXKOKRw26u67F4mrsN3bTYI/hls/5uGBKQdmwh/cam1d36/s.m3u8",
+          "location": "Simpang Yarsi",
+          "latitude": -0.31125679,
+          "longitude": 100.37230249,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "bkt-31",
+          "name": "[D28]",
+          "url": "https://hls.bukittinggikota.go.id/hls1/S8CLldgSvMnakXwcqcfUXXHsV1V3D4/hls/vaGEV01I5C/cam1d28/s.m3u8",
+          "location": "Simpang Mandiangin",
+          "latitude": -0.30010888,
+          "longitude": 100.37460975,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "bkt-32",
+          "name": "[D30]",
+          "url": "https://hls.bukittinggikota.go.id/hls1/S8CLldgSvMnakXwcqcfUXXHsV1V3D4/hls/vaGEV01I5C/cam1d30/s.m3u8",
+          "location": "Simpang Mandiangin",
+          "latitude": -0.30010888,
+          "longitude": 100.37460975,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "bkt-33",
+          "name": "[D31]",
+          "url": "https://hls.bukittinggikota.go.id/hls2/1JsXXZ1uXKOKRw26u67F4mrsN3bTYI/hls/5uGBKQdmwh/cam1d31/s.m3u8",
+          "location": "Simpang Mandiangin",
+          "latitude": -0.30010888,
+          "longitude": 100.37460975,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "bkt-34",
+          "name": "[D26]",
+          "url": "https://hls.bukittinggikota.go.id/hls1/S8CLldgSvMnakXwcqcfUXXHsV1V3D4/hls/vaGEV01I5C/cam1d26/s.m3u8",
+          "location": "Simpang Tarok",
+          "latitude": -0.31259907,
+          "longitude": 100.38045039,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "bkt-35",
+          "name": "[D32]",
+          "url": "https://hls.bukittinggikota.go.id/hls2/1JsXXZ1uXKOKRw26u67F4mrsN3bTYI/hls/5uGBKQdmwh/cam1d32/s.m3u8",
+          "location": "Simpang Tarok",
+          "latitude": -0.31259907,
+          "longitude": 100.38045039,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "bkt-36",
+          "name": "[D33]",
+          "url": "https://hls.bukittinggikota.go.id/hls2/1JsXXZ1uXKOKRw26u67F4mrsN3bTYI/hls/5uGBKQdmwh/cam1d33/s.m3u8",
+          "location": "Simpang Tarok",
+          "latitude": -0.31259907,
+          "longitude": 100.38045039,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "bkt-37",
+          "name": "[D37]",
+          "url": "https://hls.bukittinggikota.go.id/hls2/1JsXXZ1uXKOKRw26u67F4mrsN3bTYI/hls/5uGBKQdmwh/cam1d37/s.m3u8",
+          "location": "Simpang Jirek",
+          "latitude": -0.29245194,
+          "longitude": 100.36703637,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "bkt-38",
+          "name": "[D38]",
+          "url": "https://hls.bukittinggikota.go.id/hls2/1JsXXZ1uXKOKRw26u67F4mrsN3bTYI/hls/5uGBKQdmwh/cam1d38/s.m3u8",
+          "location": "Simpang Jirek",
+          "latitude": -0.29245194,
+          "longitude": 100.36703637,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "bkt-39",
+          "name": "[D39]",
+          "url": "https://hls.bukittinggikota.go.id/hls2/1JsXXZ1uXKOKRw26u67F4mrsN3bTYI/hls/5uGBKQdmwh/cam1d39/s.m3u8",
+          "location": "Simpang Jirek",
+          "latitude": -0.29245194,
+          "longitude": 100.36703637,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "bkt-40",
+          "name": "[D40]",
+          "url": "https://hls.bukittinggikota.go.id/hls2/1JsXXZ1uXKOKRw26u67F4mrsN3bTYI/hls/5uGBKQdmwh/cam1d40/s.m3u8",
+          "location": "Simpang Jirek",
+          "latitude": -0.29245194,
+          "longitude": 100.36703637,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "bkt-41",
+          "name": "[D1]",
+          "url": "https://hls.bukittinggikota.go.id/hls3/wlRJXDnLF0nDarpukpIkiPcPiJquQU/hls/5uGBKQdmwh/cam2d1/s.m3u8",
+          "location": "Simpang Parak Kopi Bawah",
+          "latitude": -0.3054456,
+          "longitude": 100.36607654,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "bkt-42",
+          "name": "[D3]",
+          "url": "https://hls.bukittinggikota.go.id/hls3/wlRJXDnLF0nDarpukpIkiPcPiJquQU/hls/5uGBKQdmwh/cam2d3/s.m3u8",
+          "location": "Simpang Parak Kopi Bawah",
+          "latitude": -0.3054456,
+          "longitude": 100.36607654,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "bkt-43",
+          "name": "[D13]",
+          "url": "https://hls.bukittinggikota.go.id/hls3/wlRJXDnLF0nDarpukpIkiPcPiJquQU/hls/5uGBKQdmwh/cam2d13/s.m3u8",
+          "location": "Bantola",
+          "latitude": -0.30294572,
+          "longitude": 100.3646555,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "bkt-44",
+          "name": "[D14]",
+          "url": "https://hls.bukittinggikota.go.id/hls3/wlRJXDnLF0nDarpukpIkiPcPiJquQU/hls/5uGBKQdmwh/cam2d14/s.m3u8",
+          "location": "Simpang Parak Kopi Dalam",
+          "latitude": -0.30575685,
+          "longitude": 100.36653558,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "bkt-45",
+          "name": "[D5]",
+          "url": "https://hls.bukittinggikota.go.id/hls3/wlRJXDnLF0nDarpukpIkiPcPiJquQU/hls/5uGBKQdmwh/cam2d5/s.m3u8",
+          "location": "Banto Laweh",
+          "latitude": -0.30490056,
+          "longitude": 100.36497774,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "bkt-46",
+          "name": "[D8]",
+          "url": "https://hls.bukittinggikota.go.id/hls3/wlRJXDnLF0nDarpukpIkiPcPiJquQU/hls/5uGBKQdmwh/cam2d8/s.m3u8",
+          "location": "Banto Laweh",
+          "latitude": -0.30490056,
+          "longitude": 100.36497774,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "bkt-47",
+          "name": "[D9]",
+          "url": "https://hls.bukittinggikota.go.id/hls3/wlRJXDnLF0nDarpukpIkiPcPiJquQU/hls/5uGBKQdmwh/cam2d9/s.m3u8",
+          "location": "Banto Laweh",
+          "latitude": -0.30490056,
+          "longitude": 100.36497774,
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "payakumbuh",
+      "name": "Kota Payakumbuh",
+      "province": "Sumatera Barat",
+      "source": "kominfo.payakumbuhkota.go.id",
+      "streams": [
+        {
+          "id": "pk-yt-01",
+          "name": "CCTV 1",
+          "url": "https://www.youtube.com/embed/0KUgawJd4Zk",
+          "location": "Kotang Alur",
+          "province": "Sumatera Barat",
+          "type": "YouTube",
+          "status": "verified"
+        },
+        {
+          "id": "pk-yt-02",
+          "name": "CCTV 2",
+          "url": "https://www.youtube.com/embed/AZCfx3oer7g",
+          "location": "Kantor Segung",
+          "province": "Sumatera Barat",
+          "type": "YouTube",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "padang-pariaman",
+      "name": "Kabupaten Padang Pariaman",
+      "province": "Sumatera Barat",
+      "source": "apk.binamarga.pu.go.id + YouTube",
+      "streams": [
+        {
+          "id": "ppr-01",
+          "name": "Jalan Lintas",
+          "url": "https://apk.binamarga.pu.go.id/cctv-rtsp-to-web/stream/e7a786f5-02b7-41b1-bd17-ee86e691fe29/channel/0/hls/live/index.m3u8",
+          "location": "Jalan Lintas",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "ppr-02",
+          "name": "YouTube Live",
+          "url": "https://www.youtube.com/embed/mWL9PxFpo7A",
+          "location": "Jalan Lintas",
+          "province": "Sumatera Barat",
+          "type": "YouTube",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "padang-sidempuan",
+      "name": "Kabupaten Padang Sidempuan",
+      "province": "Sumatera Barat",
+      "source": "apk.binamarga.pu.go.id",
+      "streams": [
+        {
+          "id": "pss-01",
+          "name": "Stream 1",
+          "url": "https://apk.binamarga.pu.go.id/cctv-rtsp-to-web/stream/5cf911e0-7152-4631-8dfb-3b5072aaf15f/channel/0/hls/live/index.m3u8",
+          "location": "Monitoring",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        },
+        {
+          "id": "pss-02",
+          "name": "Stream 2",
+          "url": "https://apk.binamarga.pu.go.id/cctv-rtsp-to-web/stream/642dbfa8-177d-4177-9b95-144adaeb493a/channel/0/hls/live/index.m3u8",
+          "location": "Kotang Alur",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "koto-baru",
+      "name": "Koto Baru",
+      "province": "Sumatera Barat",
+      "source": "streamcctv.padanggo.id",
+      "streams": [
+        {
+          "id": "kbaru-01",
+          "name": "Kamera 1",
+          "url": "https://streamcctv.padanggo.id:8080/cam1/index.m3u8",
+          "location": "Kotang Alur",
+          "province": "Sumatera Barat",
+          "type": "HLS",
+          "status": "verified"
+        }
       ]
     }
   ]

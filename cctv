@@ -241,6 +241,112 @@ cmd_stats() {
     python3 "$JSON_HELPER" -f "$STREAMS_FILE" stats
 }
 
+cmd_list_region() {
+    local region_id="$1"
+    [[ -z "$region_id" ]] && { log_error "Usage: ./cctv list-<region>"; exit 1; }
+    python3 "$JSON_HELPER" -f "$STREAMS_FILE" list --json --filter "" 2>/dev/null | python3 -c "
+import json, sys
+try:
+    data = json.load(sys.stdin)
+except:
+    sys.exit(0)
+streams = [s for s in data if s.get('_region_id') == '$region_id']
+print(json.dumps(streams, indent=2, ensure_ascii=False))
+" || { log_error "Gagal mengambil daftar $region_id"; exit 1; }
+}
+
+cmd_play_region() {
+    local region_id="$1"; local identifier="$2"
+    [[ -z "$region_id" ]] || [[ -z "$identifier" ]] && { log_error "Usage: ./cctv play-<region> <nama|nomor>"; exit 1; }
+    # Dapatkan semua stream dari region yang dipilih
+    local streams=$(python3 -c "
+import json, sys
+data = json.load(open('$STREAMS_FILE'))
+region = [r for r in data.get('regions',[]) if r.get('id') == '$region_id']
+if not region:
+    print(''); sys.exit(1)
+r = region[0]
+for s in r.get('streams', []):
+    print(s.get('url',''))
+" 2>/dev/null)
+    [[ -z "$streams" ]] && { log_error "Stream tidak ditemukan di $region_id"; exit 1; }
+    # Ambil stream nomor identifier
+    local url=$(echo "$streams" | head -n "$identifier" | tail -n 1)
+    [[ -z "$url" ]] && { log_error "Stream ke-$identifier tidak ada di $region_id"; exit 1; }
+    log_info "Memutar ($region_id): $identifier"
+    log_info "URL: $url"
+    local cmd=(mpv --force-window=yes --demuxer-lavf-format=hls --title="CCTV $region_id: $identifier" "$url")
+    "${cmd[@]}" || log_error "Gagal memutar stream"
+}
+
+cmd_info_region() {
+    local region_id="$1"
+    [[ -z "$region_id" ]] && { log_error "Usage: ./cctv info-<region>"; exit 1; }
+    python3 "$JSON_HELPER" -f "$STREAMS_FILE" stats 2>/dev/null | python3 -c "
+import json, sys
+data = json.load(open('$STREAMS_FILE'))
+region = [r for r in data.get('regions',[]) if r.get('id') == '$region_id']
+if not region:
+    print('Region tidak ditemukan'); sys.exit(0)
+r = region[0]
+print(f'\\n📊 STATISTIK {r[\"name\"]}:')
+print(f'   Total Stream: {len(r.get(\"streams\",[]))}')
+print(f'   Provinsi: {r.get(\"province\",\"-\")}')
+print(f'   Sumber: {r.get(\"source\",\"-\")}')
+print(f'   Lokasi: {r.get(\"location\",\"-\")}')
+print()
+"
+}
+
+cmd_search_region() {
+    local region_id="$1"; local query="$2"
+    [[ -z "$region_id" ]] || [[ -z "$query" ]] && { log_error "Usage: ./cctv search-<region> <query>"; exit 1; }
+    python3 "$JSON_HELPER" -f "$STREAMS_FILE" list --json --filter "$query" 2>/dev/null | python3 -c "
+import json, sys
+try:
+    data = json.load(sys.stdin)
+except:
+    sys.exit(0)
+streams = [s for s in data if s.get('_region_id') == '$region_id' and '$query'.lower() in s.get('name','').lower() or '$query'.lower() in s.get('kode','').lower() or '$query'.lower() in s.get('location','').lower()]
+if not streams:
+    print('Tidak ditemukan'); sys.exit(0)
+for i, s in enumerate(streams, 1):
+    print(f'  {i:>2} [{s.get(\"kode\",\"-\")}] {s.get(\"name\",\"Unknown\")} - {s.get(\"location\",\"-\")}')
+"
+}
+
+cmd_export_region() {
+    local region_id="$1"; local fmt="$2"
+    [[ -z "$region_id" ]] && { log_error "Usage: ./cctv export-<region> <json|md|both>"; exit 1; }
+    local dir="${SCRIPT_DIR}/exports"
+    mkdir -p "$dir"
+    python3 -c "
+import json, sys, os
+from pathlib import Path
+region_id = os.environ.get('REGION_ID', '$region_id')
+fmt = os.environ.get('FMT', '$fmt')
+data = json.load(open('$STREAMS_FILE'))
+region = [r for r in data.get('regions',[]) if r.get('id') == region_id]
+if not region:
+    print('Region tidak ditemukan', file=sys.stderr); sys.exit(1)
+r = region[0]
+streams = r.get('streams', [])
+if fmt in ('json', 'both'):
+    out = Path('$dir') / f'{region_id}.json'
+    out.write_text(json.dumps(r, indent=2, ensure_ascii=False), encoding='utf-8')
+    print(f'Exported JSON: {out}')
+if fmt in ('md', 'both'):
+    out = Path('$dir') / f'{region_id}.md'
+    lines = [f'# {r.get(\"name\")}', '', f'Provinsi: {r.get(\"province\",\"-\")}', f'Total Stream: {len(streams)}', '']
+    lines.append('| No | Kode | Nama | Lokasi | URL | Status |')
+    lines.append('|----|------|------|--------|-----|--------|')
+    for i, s in enumerate(streams, 1):
+        lines.append(f'| {i} | {s.get(\"kode\",\"-\")} | {s.get(\"name\",\"-\")} | {s.get(\"location\",\"-\")} | {s.get(\"url\",\"-\")} | {s.get(\"status\",\"-\")} |')
+    out.write_text(chr(10).join(lines) + chr(10), encoding='utf-8')
+    print(f'Exported Markdown: {out}')
+" REGION_ID="$region_id" FMT="$fmt"
+}
+
 main() {
     ensure_dirs
     [[ $# -eq 0 ]] && { print_help; exit 0; }
@@ -255,6 +361,49 @@ main() {
         info|show) cmd_info "$@" ;;
         test|check) cmd_test "$@" ;;
         stats) cmd_stats "$@" ;;
+        list-summalkot-solok) cmd_list_region "summalkot-solok" ;;
+        play-summalkot-solok) cmd_play_region "summalkot-solok" "$@" ;;
+        info-summalkot-solok) cmd_info_region "summalkot-solok" ;;
+        search-summalkot-solok) cmd_search_region "summalkot-solok" "$@" ;;
+        export-summalkot-solok) cmd_export_region "summalkot-solok" "$@" ;;
+        list-padang-panjang) cmd_list_region "padang-panjang" ;;
+        play-padang-panjang) cmd_play_region "padang-panjang" "$@" ;;
+        info-padang-panjang) cmd_info_region "padang-panjang" ;;
+        search-padang-panjang) cmd_search_region "padang-panjang" "$@" ;;
+        export-padang-panjang) cmd_export_region "padang-panjang" "$@" ;;
+        list-pesisir-selatan) cmd_list_region "pesisir_selatan" ;;
+        play-pesisir-selatan) cmd_play_region "pesisir_selatan" "$@" ;;
+        info-pesisir-selatan) cmd_info_region "pesisir_selatan" ;;
+        export-pesisir-selatan) cmd_export_region "pesisir-selatan" "$@" ;;
+        list-demak) cmd_list_region "demak" ;;
+        play-demak) cmd_play_region "demak" "$@" ;;
+        info-demak) cmd_info_region "demak" ;;
+        export-demak) cmd_export_region "demak" "$@" ;;
+        list-padang) cmd_list_region "padang" ;;
+        play-padang) cmd_play_region "padang" "$@" ;;
+        info-padang) cmd_info_region "padang" ;;
+        export-padang) cmd_export_region "padang" "$@" ;;
+        list-bukittinggi) cmd_list_region "bukittinggi" ;;
+        play-bukittinggi) cmd_play_region "bukittinggi" "$@" ;;
+        info-bukittinggi) cmd_info_region "bukittinggi" ;;
+        search-bukittinggi) cmd_search_region "bukittinggi" "$@" ;;
+        export-bukittinggi) cmd_export_region "bukittinggi" "$@" ;;
+        list-payakumbuh) cmd_list_region "payakumbuh" ;;
+        play-payakumbuh) cmd_play_region "payakumbuh" "$@" ;;
+        info-payakumbuh) cmd_info_region "payakumbuh" ;;
+        export-payakumbuh) cmd_export_region "payakumbuh" "$@" ;;
+        list-padang-pariaman) cmd_list_region "padang-pariaman" ;;
+        play-padang-pariaman) cmd_play_region "padang-pariaman" "$@" ;;
+        info-padang-pariaman) cmd_info_region "padang-pariaman" ;;
+        export-padang-pariaman) cmd_export_region "padang-pariaman" "$@" ;;
+        list-padang-sidempuan) cmd_list_region "padang-sidempuan" ;;
+        play-padang-sidempuan) cmd_play_region "padang-sidempuan" "$@" ;;
+        info-padang-sidempuan) cmd_info_region "padang-sidempuan" ;;
+        export-padang-sidempuan) cmd_export_region "padang-sidempuan" "$@" ;;
+        list-koto-baru) cmd_list_region "koto-baru" ;;
+        play-koto-baru) cmd_play_region "koto-baru" "$@" ;;
+        info-koto-baru) cmd_info_region "koto-baru" ;;
+        export-koto-baru) cmd_export_region "koto-baru" "$@" ;;
         -h|--help|help) print_help ;;
         -v|--version) echo "cctv-indonesia-cli v3.0 - Verified Streams" ;;
         *) log_error "Perintah tidak dikenal: $cmd"; exit 1 ;;
